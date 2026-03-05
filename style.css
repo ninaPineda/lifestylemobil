@@ -1,0 +1,217 @@
+:root{
+
+--medium-jungle:#02a217;
+--dark-emerald:#005a0c;
+--gold:#ffd621;
+--floral-white:#fffdf2;
+--evergreen:#152317;
+
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+font-family:Inter, sans-serif;
+background:var(--floral-white);
+color:var(--evergreen);
+
+}
+
+.logo {
+    height:5rem;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:20px 10%;
+
+background:var(--dark-emerald);
+color:white;
+
+}
+
+nav a{
+
+margin-left:25px;
+text-decoration:none;
+color:white;
+
+}
+
+nav a:hover{
+color:var(--gold);
+}
+
+
+/* HERO */
+
+.hero{
+
+height:80vh;
+
+background:
+linear-gradient(
+rgba(0,0,0,0.45),
+rgba(0,0,0,0.45)
+),
+url("assets/hero.jpg");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+align-items:center;
+
+padding:0 10%;
+
+color:white;
+
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:500px;
+margin-bottom:30px;
+}
+
+.cta{
+
+background:var(--gold);
+padding:14px 28px;
+border-radius:8px;
+
+text-decoration:none;
+font-weight:600;
+color:black;
+
+}
+
+
+/* TOPICS */
+
+.topics{
+
+padding:100px 10%;
+
+}
+
+.cards{
+
+margin-top:40px;
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+
+}
+
+.card{
+
+height:220px;
+
+color:white;
+
+display:flex;
+flex-direction:column;
+justify-content:flex-end;
+
+padding:25px;
+
+border-radius:12px;
+
+background-size:cover;
+background-position:center;
+
+position:relative;
+overflow:hidden;
+
+}
+
+.card::before{
+
+content:"";
+position:absolute;
+inset:0;
+
+background:linear-gradient(
+rgba(0,0,0,0),
+rgba(0,0,0,0.7)
+);
+
+}
+
+.card h3,
+.card p{
+position:relative;
+z-index:2;
+}
+
+/* CARD BACKGROUNDS */
+
+.ev{
+background-image:url("assets/ev-card.jpg");
+}
+
+.camper{
+background-image:url("assets/camper-card.jpg");
+}
+
+.blog{
+background-image:url("assets/blog-card.jpg");
+}
+
+
+/* YOUTUBE */
+
+.youtube{
+
+padding:100px 10%;
+background:white;
+
+}
+
+.video{
+
+margin-top:40px;
+
+position:relative;
+padding-bottom:56%;
+
+}
+
+.video iframe{
+
+position:absolute;
+width:100%;
+height:100%;
+
+}
+
+
+/* FOOTER */
+
+footer{
+
+padding:40px;
+text-align:center;
+
+background:var(--evergreen);
+color:white;
+
+}
